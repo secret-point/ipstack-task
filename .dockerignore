@@ -1,0 +1,12 @@
+.git
+.gitignore
+.env
+log/*
+tmp/*
+!tmp/pids
+tmp/pids/*
+!tmp/pids/.keep
+coverage
+spec/examples.txt
+.rspec_status
+README.md
